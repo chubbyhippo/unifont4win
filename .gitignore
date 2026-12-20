@@ -1,0 +1,10 @@
+# Editor settings
+.idea/
+.vscode/
+
+# Windows-generated files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
